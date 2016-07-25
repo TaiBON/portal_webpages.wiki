@@ -1,6 +1,6 @@
 # TaiBON 網站需求
 ## 背景：
-TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon.org)所建構的臺灣生物多樣性的觀測網路。主要呈現臺灣國家層級的生物多樣性指標之綜覽、趨勢及細節等，並持續監測，未來可結合公民參與
+TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon.org) 所建構的臺灣生物多樣性的觀測網路。主要呈現臺灣國家層級的生物多樣性指標之綜覽、趨勢及細節等，並持續監測，未來可結合公民參與，持續關注生物多樣性的議題，並藉此維護生物多樣性
 
 ## 使用者需求(2015 計畫報告修改）
 
@@ -31,8 +31,9 @@ TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon
 | 縮寫    | 全名              |
 | :----- | :---------------- |
 | CMS    | 內容管理系統        |
-| portal | 入口網站           |
 | data portal | 資料平台網站   |
+| portal | 入口網站           |
+| PSBR | pressure, status, benefit, response ，指生物多樣性指標的四個分類 |
 | RWD | responsive web design, 響應式網站設計 |
 | TBD | to be decided, 尚待決定 |
 
