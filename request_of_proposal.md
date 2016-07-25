@@ -5,7 +5,7 @@ TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon
 ## 使用者需求(2015 計畫報告修改）
 
 1. 針對不同使用者分眾，以「一般大眾」、「政府機關」、「研究者」三大類型做入口網站做不同目標導向之區分
-2. 具有不同身分權限設定，可分眾取得不同類型資料
+2. 具有不同身分權限設定，可分眾取得不同類型資料 (TBD)
 3. 生物多樣性指標及監測所需資料需有資料檢核機制
    1. 建立 metadata ([EML](https://en.wikipedia.org/wiki/Ecological_Metadata_Language), [GBIF IPT](www.gbif.org/ipt) 發布資料)
    2. 建立資料品質確保及控制(quality assurance & quality control)機制
@@ -47,7 +47,8 @@ TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon
 2. 字型大小、配色以適合閱讀為原則
 3. 首頁的版面配置 landing page 把生物多樣性指標以 bootstrap carousel + jumbotron 大螢幕的方式或類似的方式呈現，landing page 的區塊分為下列項目：
     1. 頁首：具有logo、導覽列，其連結包含「首頁」、「關於」、「指標與監測」、「資料」、「相關網站」及「聯絡」
-    2. 搜尋工具列
+    2. 頁首：搜尋工具列
+    3. 頁首：使用者分群連結
     3. 探索生物多樣性指標，以 carousel 方式輪播顯示在
     4. TaiBON 三大主軸：愛知目標、生物多樣性指標、監測，每個主軸接有一個顯目 logo 及簡單介紹
     5. 三大主軸的主題展示，例如生物多樣性指標 PSBR 分類
