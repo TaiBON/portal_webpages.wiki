@@ -67,7 +67,7 @@ TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon
 5. 將「生物多樣性指標」建立一個 drupal 內容(content)架構，並命名為 indicators，其內容包括議題、指標名稱、指標類別、意義、定義、測量方法、指標負責單位、指標建議、參考資訊、指標對應（包含聯合國永續指標(SDGs)、愛知目標、生物多樣性行動方案等三個目標）、指標視覺化、指標更新日期等欄位    
     1. 指標對應目標，聯合國永續指標 SDGs為第 14 和第 15 項（請參見附表）
     2. 指標對應愛知目標（請參見附表）
-    3. 指標視覺化需從 data portal 的資料製成互動式的趨勢圖(目前使用 plot.ly embedded figures)
+    3. 指標視覺化需從 data portal 的資料製成互動式的趨勢圖(目前使用 plot.ly embedded figures，或是另外使用 D3.js library 來設計)
 
 6. 「指標儀錶板」為「生物多樣性指標」(content type: indicators)的 View，以 PSBR 為導覽分類
     6.1 導覽分類採用浮動式選單設計
