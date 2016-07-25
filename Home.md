@@ -1,3 +1,3 @@
 TaiBON 生物多樣性指標入口網頁 wiki
 
-[request of proposal]
+[系統需求規格書](request_of_proposal)
