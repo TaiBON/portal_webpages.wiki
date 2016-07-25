@@ -1,4 +1,4 @@
-# TaiBON 網站需求
+# TaiBON 網站需求
 ## 背景：
 TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon.org) 所建構的臺灣生物多樣性的觀測網路。主要呈現臺灣國家層級的生物多樣性指標之綜覽、趨勢及細節等，並持續監測，未來可結合公民參與，持續關注生物多樣性的議題，並藉此維護生物多樣性
 
@@ -63,6 +63,18 @@ TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon
        5. **聯絡我們**：聯絡資訊、意見回饋
 
     9. 頁尾(2)： rss 訂閱、社群連結(facebook, Google+, twitter, etc.)
+
+    ![Fig. 1: TaiBON landing page 首頁模版(1)](https://raw.github.com/TaiBON/portal_webpages/master/images/TaiBON_landingpage_1.png)
+    Fig. 1: TaiBON landing page 首頁模版(1)
+
+    ![Fig. 2: TaiBON landing page 首頁模版(2)](https://raw.github.com/TaiBON/portal_webpages/master/images/TaiBON_landingpage_2.png)
+    Fig. 2: TaiBON landing page 首頁模版(2)
+    
+    ![Fig. 3: TaiBON landing page 首頁模版(3)](https://raw.github.com/TaiBON/portal_webpages/master/images/TaiBON_landingpage_3.png)
+    Fig. 3: TaiBON landing page 首頁模版(3)
+    
+    ![Fig. 4: TaiBON landing page 首頁模版(4)](https://raw.github.com/TaiBON/portal_webpages/master/images/TaiBON_landingpage_4.png)
+    Fig. 4: TaiBON landing page 首頁模版(4)
 
 5. 將「生物多樣性指標」建立一個 drupal 內容(content)架構，並命名為 indicators，其內容包括議題、指標名稱、指標類別、意義、定義、測量方法、指標負責單位、指標建議、參考資訊、指標對應（包含聯合國永續指標(SDGs)、愛知目標、生物多樣性行動方案等三個目標）、指標視覺化、指標更新日期等欄位    
     1. 指標對應目標，聯合國永續指標 SDGs為第 14 和第 15 項（請參見附表）
