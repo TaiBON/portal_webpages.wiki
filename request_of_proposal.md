@@ -33,7 +33,7 @@ TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon
 | CMS    | 內容管理系統        |
 | data portal | 資料平台網站   |
 | portal | 入口網站           |
-| PSBR | pressure, status, benefit, response ，指生物多樣性指標的四個分類 |
+| PSBR | pressure, state, benefit, response ，指生物多樣性指標的四個分類 |
 | RWD | responsive web design, 響應式網站設計 |
 | TBD | to be decided, 尚待決定 |
 
