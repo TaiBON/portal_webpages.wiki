@@ -104,7 +104,8 @@ TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon
 8. portal 和 data portal 皆使用 docker container
 
 
-### 參考文獻
+### 參考文獻及延伸閱讀
 
 1. [Responsive Web Design, https://en.wikipedia.org/wiki/Responsive_web_design](https://en.wikipedia.org/wiki/Responsive_web_design)
-2. [Attacking SSL when using RC4](http://www.imperva.com/docs/HII_Attacking_SSL_when_using_RC4.pdf)
+2. Attacking SSL when using RC4. URL: [http://www.imperva.com/docs/HII_Attacking_SSL_when_using_RC4.pdf](http://www.imperva.com/docs/HII_Attacking_SSL_when_using_RC4.pdf)
+3. Docker. URL: [http://docker.com](http://docker.com)
