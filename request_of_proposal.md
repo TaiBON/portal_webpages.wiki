@@ -2,7 +2,7 @@
 ## 背景：
 TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon.org) 所建構的臺灣生物多樣性的觀測網路。主要呈現臺灣國家層級的生物多樣性指標之綜覽、趨勢及細節等，並持續監測，未來可結合公民參與，持續關注生物多樣性的議題，並藉此維護生物多樣性
 
-## 使用者需求(2015 計畫報告修改）
+## 使用者需求(2015 計畫報告修改)
 
 1. 針對不同使用者分眾，以「一般大眾」、「政府機關」、「研究者」三大類型做入口網站做不同目標導向之區分
 2. <strike>具有不同身分權限設定，可分眾取得不同類型資料</strike> (TBD)
@@ -51,7 +51,10 @@ TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon
     3. 頁首 (3)：使用者分群連結(一般大眾、研究者、政府機關)
        1. 針對每個分群，各自有一個頁面的連結
        2. 在各自分群頁面連結中有不同分類屬性的說明，例如：研究者頁面中有如何使用資料的說明、資料平台的連結等
-    3. 探索生物多樣性指標，以 carousel 方式輪播顯示在此區塊
+    3. 探索生物多樣性指標，以 carousel 方式輪播顯示在此區塊，其元素包括
+       1. 簡單的一句話來說明該生物多樣性指標的特徵、意義或是值得報導的內容
+       2. 該生物多樣性指標的一小段摘要
+       3. 該生物多樣性指標的視覺化趨勢圖
     4. TaiBON 三大主軸：愛知目標、生物多樣性指標、監測，每個主軸接有一個顯目 logo 及簡單介紹
     5. 三大主軸的主題展示，例如生物多樣性指標 PSBR 分類
     6. 「聽聽專家及生態工作者的說法」，此區塊為訪談生物多樣性專家及相關 NGO、生態工作者的證言(testimonial)
@@ -66,7 +69,7 @@ TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon
 
     9. 頁尾(2)： rss 訂閱、社群連結([facebook](http://facebook.com), [Google+](http://plus.google.com), [twitter](http://twitter.com), etc.)
 
-5. 將「生物多樣性指標」建立一個 drupal 內容(content)架構，並命名為 indicators，其內容包括議題、指標名稱、指標類別、意義、定義、測量方法、指標負責單位、指標建議、參考資訊、指標對應（包含聯合國永續指標(SDGs)、愛知目標、生物多樣性行動方案等三個目標）、指標視覺化、指標更新日期等欄位    
+5. 將「生物多樣性指標」建立一個 drupal 內容(content)架構，並命名為 indicators，其內容包括議題、指標名稱、指標類別、意義、定義、測量方法、指標負責單位、指標建議、參考資訊、指標對應（包含聯合國永續指標(SDGs)、愛知目標、生物多樣性行動方案等三個目標）、指標視覺化、指標更新日期等欄位 
     1. 指標對應目標，聯合國永續指標 SDGs為第 14 和第 15 項（請參見附表）
     2. 指標對應愛知目標（請參見附表）
     3. 指標視覺化需從 data portal 的資料製成互動式的趨勢圖(目前使用 plot.ly embedded figures，或是另外使用 D3.js library 來設計)
@@ -75,12 +78,12 @@ TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon
     1. 導覽分類採用浮動式選單設計
     2. 可依照指標之議題、負責單位來排序
 
-6. logo 設計，設計原則以平面簡潔為精神，閱讀者可一看到 logo 就了解其意義
-   1. TaiBON 的主 logo，兩個版型：彩色及灰階。網站的favicon
-   2. PSBR(pressure, state, benefit, response) 的小 logo (以平面、簡潔為設計精神） 
-7. portal 未來需要有英文版本，因此在設計內容架構時須考量到語言
-8. <font style="color=red">需有無障礙網頁認證(TBD)</font>
-9. 每個內容頁面下方需有留言區，採用 [disqus](http://disqus.com) 平台
+7. logo 設計，設計原則以平面簡潔為精神，閱讀者可一看到 logo 就了解其意義
+   1. TaiBON 的主 logo，兩個版型：彩色及灰階。另外也有網站的 favicon 
+   2. PSBR(pressure, state, benefit, response) 的小 logo (以平面、簡潔為設計精神)
+8. portal 未來需要有英文版本，因此在設計內容架構時須考量到語言(中文版本及英文版本等)
+9. <font style="color=red">需有無障礙網頁認證(TBD)</font>
+10. 每個內容頁面下方需有留言區，採用 [disqus](http://disqus.com) 平台
 
 ### 網路
 
