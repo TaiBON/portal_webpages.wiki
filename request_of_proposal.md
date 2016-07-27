@@ -101,7 +101,7 @@ TaiBON (Taiwan Biodiversity Observation Network)是根據 [GeoBON](http://geobon
 5. 作業系統需有防火牆
 6. 登入 CMS 後台需強迫使用 https 協定
 7. 網頁伺服器及資料庫需安裝於 chroot 環境中，例如 jail
-8. portal 和 data portal 皆使用 docker container
+8. portal 和 data portal 皆使用 docker container，以利後續的移植及設定的一致性
 
 
 ### 參考文獻及延伸閱讀
