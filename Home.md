@@ -4,7 +4,14 @@
 * [系統需求規格書](request_of_proposal)
 * [首頁模版概念](landing_page_mockup)
 
-## 生物多樣性指標計算
+## 網站架構及內容
+* [網站架構](web_construction_version_2)
+* [[關於](https://github.com/TaiBON/portal_webpages/blob/master/about/about_all.md)](web_about)
+* [[指標與監測](https://github.com/TaiBON/portal_webpages/blob/master/Indicator/indicator_all.md)](web_indicator_monitoring)
+* [資料](web_data)
+* [相關網站](web_Related)
+* [聯絡](web_contact)
 
+## 生物多樣性指標計算
 * [計算模版概念](computing_template)
 
