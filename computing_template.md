@@ -55,6 +55,31 @@ find_sa_curve_function = function(sparea_data) {
 find_sa_curve_function(sa_df)
 ```
 
+### 3. 引用其他的 jupyter notebook 當成函式庫
+
+使用 python 核心，透過 rpy2 來呼叫 R 
+```python
+%reload_ext jupyter_cms
+%reload_ext rpy2.ipython
+from jupyter_cms.loader import load_notebook
+apicook = load_notebook('../interesting_notebook.ipynb')
+```
+在 jupyter notebook 中，可使用 %%R 來執行 R 的程式碼
+
+```python
+%%R
+pkgTest("ggplot2")
+...
+...
+```
+若要使用外部的 notebook 函式，可以採用以下的方法：
+
+```python
+# 載入 jupyter notebook: find_a_curve_function.ipynb
+fsc = load_notebook('find_sa_curve_function.ipynb’)
+apicook.register_function(fsc.r_find_sa_curve_function)
+```
+
 ## 情境
 
 ### 情境一、計算某一特定指標，例如森林覆蓋比例。
