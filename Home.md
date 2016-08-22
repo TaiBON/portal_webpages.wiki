@@ -8,6 +8,7 @@
 * [網站架構](web_construction_version_2)
 * [[關於](https://github.com/TaiBON/portal_webpages/blob/master/about/about_all.md)](web_about)
   * [[甚麼是TaiBON](https://github.com/TaiBON/portal_webpages/blob/master/about/What's%20the%20TaiBON.md)](web_about_What's the TaiBON)
+  * [目標及策略](web_strategy)
 * [[指標與監測](https://github.com/TaiBON/portal_webpages/blob/master/Indicator/Indicator%20and%20monitoring.md)](web_indicator_monitoring)
   * [[指標評估與分析](https://github.com/TaiBON/portal_webpages/blob/master/Indicator/Evaluate%20and%20analysis.md)](web_indicator_analysis)
   * [[生物多樣性指標儀錶板](https://github.com/TaiBON/portal_webpages/blob/master/Indicator/Dashboard.md)](web_indicator_Dashboard)
