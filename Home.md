@@ -11,7 +11,7 @@
     * [甚麼是生物多樣性指標](https://github.com/TaiBON/portal_webpages/blob/master/Indicator/Indicator%20and%20monitoring.md)
     * [發展歷史](https://github.com/TaiBON/portal_webpages/blob/master/about/the%20history.md)
   * [[目標及策略](https://github.com/TaiBON/portal_webpages/blob/master/Indicator/web_strategy.md)](web_strategy)
-* [[指標與監測](https://github.com/TaiBON/portal_webpages/blob/master/Indicator/Indicator%20and%20monitoring.md)](web_indicator_monitoring)
+* [[指標與監測]()](web_indicator_monitoring)
   * [[指標評估與分析](https://github.com/TaiBON/portal_webpages/blob/master/Indicator/Evaluate%20and%20analysis.md)](web_indicator_analysis)
     * [如何選擇生物多樣性指標](https://github.com/TaiBON/portal_webpages/blob/master/Indicator/How%20choose.md)
     * 指標的類型
