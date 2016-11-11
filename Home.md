@@ -15,6 +15,7 @@
   * [[生物多樣性指標儀錶板](https://github.com/TaiBON/portal_webpages/blob/master/Indicator/Dashboard.md)](web_indicator_Dashboard)
 
 * [資料](web_data)
+* [部落格]
 * [相關網站](web_Related)
 * [聯絡](web_contact)
 
