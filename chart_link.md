@@ -8,6 +8,9 @@
 
 ## **關於**
 
+  * 指標發展流程 （[修改處](https://goo.gl/aYXdZ8)）
+
+    <img src="https://github.com/TaiBON/portal_webpages/blob/master/images/about/indicator_Process.png" width="750"& height="310">
 
 
 
