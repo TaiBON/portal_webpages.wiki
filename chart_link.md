@@ -8,10 +8,14 @@
 
 ## **關於**
 
-  * 指標發展流程 （[修改處](https://goo.gl/aYXdZ8)）
+  * 指標發展流程（[修改處](https://goo.gl/aYXdZ8)）
 
     <img src="https://github.com/TaiBON/portal_webpages/blob/master/images/about/indicator_Process.png" width="750"& height="310">
 
+
+  * 愛知目標 （[修改處](https://goo.gl/gAEbJg)）
+
+    <img src="https://github.com/TaiBON/portal_webpages/blob/master/images/about/Aichi%20target.jpg" width="750"& height="310">
 
 
 ## **指標與監測**
