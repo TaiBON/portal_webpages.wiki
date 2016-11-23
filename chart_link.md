@@ -29,7 +29,7 @@
 
   * **國家級生物多樣性指標發展與運用之架構圖** （[修改處](https://goo.gl/pWDY6e)）
 
-    <img src="https://github.com/TaiBON/portal_webpages/blob/master/images/about/structure_indicator.jpg" width="900"& height="380">
+    <img src="https://github.com/TaiBON/portal_webpages/blob/master/images/about/structure_indicator.jpg" width="910"& height="380">
 
 
 
