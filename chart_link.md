@@ -33,7 +33,7 @@
 
   * **評估我國指標的實用性及永續性架構圖** （[修改處](https://goo.gl/vRhwyV)）
 
-    <img src="https://github.com/TaiBON/portal_webpages/blob/master/images/about/development_indicator.jpg" width="910"& height="320">
+    <img src="https://github.com/TaiBON/portal_webpages/blob/master/images/about/development_indicator.jpg" width="600"& height="500">
 
 
 ## **指標與監測**
