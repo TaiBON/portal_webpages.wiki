@@ -35,5 +35,8 @@
 
     <img src="https://github.com/TaiBON/portal_webpages/blob/master/images/about/development_indicator.jpg" width="450"& height="350">
 
+  * **資料評估流程** （[修改處](https://goo.gl/pM1rfn)）
+
+    <img src="https://github.com/TaiBON/portal_webpages/blob/master/images/about/Evaluation_data.jpg" width="550"& height="700">
 
 ## **指標與監測**
